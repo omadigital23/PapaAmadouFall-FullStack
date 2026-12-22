@@ -1,13 +1,10 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-import ProofBar from "./components/ProofBar";
 import Section from "./components/Section";
-import FitGrid from "./components/FitGrid";
 import StackGrid from "./components/StackGrid";
 import FeaturedProjects from "./components/FeaturedProjects";
 import SupportingProjects from "./components/SupportingProjects";
 import SystemCase from "./components/SystemCase";
-import Principles from "./components/Principles";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -57,36 +54,11 @@ export default function Home() {
           <Hero />
         </ScrollReveal>
 
-        <ScrollReveal delay={100}>
-          <ProofBar />
-        </ScrollReveal>
-
-        <Section
-          id="fit"
-          number="01 / ROLE ALIGNMENT"
-          title="What I bring to a SaaS product team."
-          intro="The strongest match is not a list of tools. It is the ability to connect customer needs, software boundaries and reliable delivery."
-        >
-          <ScrollReveal>
-            <FitGrid />
-          </ScrollReveal>
-        </Section>
-
-        <Section
-          id="stack"
-          number="02 / TECHNICAL FIT"
-          title="A practical stack for complete web products."
-        >
-          <ScrollReveal>
-            <StackGrid />
-          </ScrollReveal>
-        </Section>
-
         <Section
           id="projects"
-          number="03 / SELECTED WORK"
-          title="Production work with visible technical evidence."
-          intro="The first two projects link to public repositories and live products. Private work is clearly labelled and never presented with unverifiable claims."
+          number="01 / SELECTED WORK"
+          title="What I’ve built."
+          intro="Explore two bilingual products, try the support demo or browse the code on GitHub."
         >
           <ScrollReveal>
             <FeaturedProjects />
@@ -98,9 +70,9 @@ export default function Home() {
 
         <Section
           id="system-case"
-          number="04 / SYSTEM THINKING"
-          title="Checkout reliability is a cross-system problem."
-          intro="The NUBIA AURA case shows how I reason across user experience, APIs, business rules and persistent data."
+          number="02 / NUBIA AURA"
+          title="What happens when a payment is interrupted?"
+          intro="A customer can lose their connection after paying. The challenge is keeping the order, payment and stock reservation in sync."
         >
           <ScrollReveal>
             <SystemCase />
@@ -108,19 +80,19 @@ export default function Home() {
         </Section>
 
         <Section
-          id="approach"
-          number="05 / HOW I WORK"
-          title="Accountable, resilient and deliberately simple."
+          id="stack"
+          number="03 / TOOLS"
+          title="My technical stack."
         >
           <ScrollReveal>
-            <Principles />
+            <StackGrid />
           </ScrollReveal>
         </Section>
 
         <Section
           id="experience"
-          number="06 / EXPERIENCE"
-          title="Technical depth reinforced by real-world responsibility."
+          number="04 / EXPERIENCE"
+          title="From support to software delivery."
         >
           <ScrollReveal>
             <Experience />

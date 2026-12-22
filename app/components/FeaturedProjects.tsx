@@ -21,13 +21,12 @@ export default function FeaturedProjects() {
           <p className="kicker">Principal case study · Full Stack Engineer</p>
           <h3>NUBIA AURA</h3>
           <p className="project-summary">
-            A bilingual e-commerce journey spanning cart, checkout, inventory,
-            payment, order history and transactional notifications.
+            I built a checkout in English and French that connects stock reservations, payments and order history.
           </p>
           <ul className="project-points">
-            <li>Responsive checkout and clear customer feedback</li>
-            <li>Trusted backend validation and stock reservations</li>
-            <li>Authentication, order data and payment integration</li>
+            <li>Show shoppers when an item is unavailable</li>
+            <li>Recheck prices and stock on the server</li>
+            <li>Send order updates after payment</li>
           </ul>
           <ol className="system-flow" aria-label="NUBIA AURA system flow">
             <li>React UI</li>
@@ -39,7 +38,7 @@ export default function FeaturedProjects() {
             <a href="https://www.nubiaaura.com/en">
               Live product <Arrow />
             </a>
-            <a href={`${githubUrl.replace("omadigital23", "omadigital23")}/NUBIAAURA`}>
+            <a href={`${githubUrl}/NUBIAAURA`}>
               Repository <Arrow />
             </a>
             <a href="#system-case">Architecture ↓</a>
@@ -63,13 +62,12 @@ export default function FeaturedProjects() {
           <p className="kicker">Production platform · Full Stack Developer</p>
           <h3>OMA Digital</h3>
           <p className="project-summary">
-            A bilingual product experience for service discovery, lead capture
-            and AI-assisted navigation, built for resilient public delivery.
+            I built a bilingual site where visitors can use an AI assistant to find a service and send an inquiry.
           </p>
           <ul className="project-points">
-            <li>Reusable Next.js interfaces and server API routes</li>
-            <li>Validation, rate limiting and secure API boundaries</li>
-            <li>Vitest, Playwright, PWA and offline capabilities</li>
+            <li>Built reusable Next.js pages and API routes</li>
+            <li>Added input validation and rate limits to protect the API</li>
+            <li>Tested with Vitest and Playwright and added offline access</li>
           </ul>
           <ol className="system-flow" aria-label="OMA Digital system flow">
             <li>Next.js UI</li>

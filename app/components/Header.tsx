@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { basePath, resumePath, githubUrl } from "../data/config";
+import { resumePath, githubUrl } from "../data/config";
 import Arrow from "./Arrow";
 
 function SunIcon() {
@@ -73,8 +73,8 @@ export default function Header() {
 
         {/* Desktop nav */}
         <div className={`nav-links ${menuOpen ? "nav-open" : ""}`}>
-          <a href="#fit" onClick={closeMenu}>Role fit</a>
           <a href="#projects" onClick={closeMenu}>Projects</a>
+          <a href="#system-case" onClick={closeMenu}>Case study</a>
           <a href="#experience" onClick={closeMenu}>Experience</a>
           <a href={githubUrl} onClick={closeMenu}>GitHub <Arrow /></a>
           <a className="nav-resume" href={resumePath} download onClick={closeMenu}>

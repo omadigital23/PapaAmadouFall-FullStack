@@ -40,7 +40,7 @@ export const supportingProjects = [
     name: "OMA Compta",
     label: "Private client product",
     role: "Full Stack Developer",
-    text: "Authenticated SaaS workflows for structured accounting operations. Claims are intentionally limited because the repository is private.",
+    text: "Authenticated SaaS workflows for structured accounting operations.",
     stack: "Authentication | Dashboards | Data workflows",
     live: "https://oma-compta.vercel.app/login",
   },

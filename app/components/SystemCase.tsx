@@ -35,18 +35,18 @@ export default function SystemCase() {
         </ol>
       </div>
       <div className="decision-panel">
-        <p className="kicker">Engineering decisions</p>
+        <p className="kicker">How I’d handle a lost connection</p>
         <div>
-          <h3>Do not trust the browser</h3>
-          <p>Use the interface for responsiveness, but enforce critical rules on the server.</p>
+          <h3>Check payment status first</h3>
+          <p>A missing confirmation screen doesn’t mean the payment failed. I’d check the payment provider’s status on the server before offering a retry.</p>
         </div>
         <div>
-          <h3>Model failure explicitly</h3>
-          <p>Design for unavailable stock, invalid sessions and interrupted payment flows.</p>
+          <h3>Protect against duplicates</h3>
+          <p>I’d use the original order ID to ensure a repeated payment notification can’t deduct stock twice.</p>
         </div>
         <div>
-          <h3>Keep state understandable</h3>
-          <p>Make transitions observable enough to diagnose and maintain after release.</p>
+          <h3>Give the shopper a way back</h3>
+          <p>While confirmation is pending, I’d show the order reference and a link to check its status in order history.</p>
         </div>
       </div>
     </div>

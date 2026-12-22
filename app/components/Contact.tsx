@@ -6,13 +6,12 @@ export default function Contact() {
     <section id="contact" className="contact" aria-labelledby="contact-title">
       <div className="shell contact-grid">
         <div>
-          <p className="kicker">07 / LET&apos;S TALK</p>
-          <h2 id="contact-title">Need an engineer who can connect the whole product?</h2>
+          <p className="kicker">05 / LET&apos;S TALK</p>
+          <h2 id="contact-title">Let’s talk about your product.</h2>
         </div>
         <div className="contact-copy">
           <p>
-            I am interested in Full Stack Engineer and SaaS product roles where
-            React/TypeScript, Python/Django, APIs, data and reliable delivery matter.
+            I’m looking for a full-stack role on a Canadian SaaS team. Feel free to reach out in English or French.
           </p>
           <a className="email" href={`mailto:${email}`}>
             {email} <Arrow />
