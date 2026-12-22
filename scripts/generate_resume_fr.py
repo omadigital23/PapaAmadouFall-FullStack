@@ -41,13 +41,13 @@ def page(index):
 def text(content, size=10, gap=4, color=ink, bold=False, indent=0):
     global y
     style = ParagraphStyle("cv", fontName="Helvetica-Bold" if bold else "Helvetica",
-                           fontSize=size, leading=size * (1.25 if first_page else 1.18), textColor=color,
+                           fontSize=size, leading=size * (1.20 if first_page else 1.22), textColor=color,
                            leftIndent=indent, firstLineIndent=-indent)
     block = Paragraph(content, style)
     _, height = block.wrap(536, 740)
     y -= height
     block.drawOn(pdf, 38, y)
-    y -= gap if first_page else max(1, gap - 1)
+    y -= max(1, gap - 1)
 
 
 def section(title):
@@ -70,7 +70,7 @@ def role(title, detail, items):
 
 def finish():
     print("Remaining space above footer:", round(y - 39))
-    assert y >= 42
+    assert y >= 48
     pdf.showPage()
 
 
@@ -110,6 +110,11 @@ role("OMA Digital — Plateforme bilingue en production",
     "Référencement naturel, application web progressive (PWA), accès hors ligne et maintenance des tests automatisés unitaires et de bout en bout.",
     "Déploiement et maintenance en production, avec des choix techniques adaptés aux besoins des clients.",
 ])
+text("SOJIF Consulting — Deux applications pour le cabinet de Dakar", 11, 2, ink, True)
+text("J’ai développé le " + link("https://www.sojifconsulting.com/fr", "site bilingue du cabinet") +
+     " pour présenter ses services en comptabilité, fiscalité, droit des affaires, ressources humaines et digitalisation. J’ai aussi créé " +
+     link("https://oma-compta.vercel.app/login", "SOJIF Compta") +
+     ", l’application interne du cabinet pour gérer les factures, suivre les règlements et assurer le suivi fiscal.")
 finish()
 
 first_page = False
@@ -124,7 +129,7 @@ role("OMA Digital — Développeur full stack et concepteur d’automatisations"
 role("XCM Sourcing — Projet Vidéotron — Agent de support technique bilingue",
      "Décembre 2020 – juin 2026", [
     "Diagnostic à distance et résolution de problèmes de connectivité, de service et de configuration en production.",
-    "Recherche des causes, documentation des anomalies complexes et transmission aux équipes spécialisées. Suivi en français et en anglais dans un contexte de volume élevé de demandes.",
+    "Recherche des causes, documentation des anomalies complexes et transmission aux équipes spécialisées. Suivi en français et en anglais.",
 ])
 role("Nettransact — Développeur web", "Temps plein | Sénégal | 2014 – 2016", [
     "Contribution à l’adaptation du site de commerce en ligne de l’entreprise à la montée en charge.",
@@ -132,14 +137,13 @@ role("Nettransact — Développeur web", "Temps plein | Sénégal | 2014 – 201
 role("Tim Hortons — Équipier au service à la clientèle", "Emploi complémentaire au Canada | Depuis juin 2026", [
     "Service à la clientèle, travail en équipe et respect des procédures au quotidien.",
 ])
-section("Expérience technique complémentaire")
-text(link("https://www.sojifconsulting.com/fr", "SOJIF Consulting") + " — Création du site bilingue du cabinet à Dakar, avec présentation des services juridiques, fiscaux et RH et formulaire de contact.")
-text(link("https://omadigital23.github.io/PapaAmadouFall/", "Assistance informatique (help desk)") + " — Support bilingue, suivi des tickets, Windows, Microsoft 365 (Outlook, Teams, OneDrive, SharePoint), notions d’Active Directory et de Microsoft Entra ID.")
+section("Assistance informatique et autres compétences")
+text(link("https://omadigital23.github.io/PapaAmadouFall/", "Assistance informatique (help desk)") +
+     " — Diagnostic à distance en français et en anglais, documentation des tickets et transmission aux équipes spécialisées. Utilisation de Zendesk, de Windows et de Microsoft 365 (Outlook, Teams, OneDrive et SharePoint). Notions d’Active Directory et de Microsoft Entra ID.")
 text("<b>Python et Django</b> — Apprentissage à l’Université de Thiès, puis pratique dans le cadre de travaux et de projets personnels. Modèles, vues, formulaires, authentification, migrations, points de terminaison REST et règles métier liées aux données.")
 text("<b>AWS, Google Cloud et n8n</b> — Mise en service de machines virtuelles, configuration de Linux, des variables d’environnement, du DNS, de Nginx et de HTTPS. Exploitation de flux par API et webhooks, diagnostic de problèmes applicatifs, réseau et de déploiement.")
 section("Méthode de travail")
-text("Suivi des besoins jusqu’à la mise en production et à la maintenance. Code typé, lisible et testable, décisions documentées, recherche des causes et contrôle des données aux interfaces entre systèmes.")
-text("Parcours simples, messages utiles en cas d’erreur et prise en compte des retours des clients. Perfectionnement par la pratique et le suivi des applications en production.")
+text("J’accompagne les projets de l’analyse des besoins à la maintenance. Je documente les décisions, rédige du code typé et testable et recherche les causes des incidents. Les retours des utilisateurs m’aident à simplifier les parcours et à améliorer la gestion des erreurs.")
 section("Formation")
 text("<b>Licence en informatique de gestion</b> — Université de Thiès, Sénégal")
 text("Systèmes d’information, Python, bases de données, génie logiciel, développement web, gestion d’entreprise et informatique des organisations.")
