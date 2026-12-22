@@ -15,7 +15,7 @@ export default function FeaturedProjects() {
             sizes="(max-width: 760px) 100vw, 50vw"
             unoptimized
           />
-          <span>Live commerce product</span>
+          <span>E-commerce case study</span>
         </div>
         <div className="feature-body">
           <p className="kicker">Principal case study · Full Stack Engineer</p>
@@ -35,13 +35,10 @@ export default function FeaturedProjects() {
             <li>Order events</li>
           </ol>
           <div className="project-links">
-            <a href="https://www.nubiaaura.com/en">
-              Live product <Arrow />
-            </a>
+            <a href="#system-case">Checkout case study ↓</a>
             <a href={`${githubUrl}/NUBIAAURA`}>
               Repository <Arrow />
             </a>
-            <a href="#system-case">Architecture ↓</a>
           </div>
         </div>
       </article>
