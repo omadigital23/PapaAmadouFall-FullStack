@@ -1279,3 +1279,20 @@ img {
   .hero .button { font-size: 13px; }
   .hero .role-card li { grid-template-columns: 78px 1fr; }
 }
+
+.stack-grid .help-desk {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  min-height: auto;
+  border-left: 4px solid var(--accent);
+}
+
+.help-desk .text-link {
+  display: inline-block;
+  width: auto;
+  margin: 16px 0 0;
+}
+
+@media (min-width: 1041px) {
+  .supporting-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

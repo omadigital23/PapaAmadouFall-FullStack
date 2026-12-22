@@ -29,6 +29,14 @@ export const roleFit = [
 
 export const supportingProjects = (fr: boolean) => [
   {
+    name: "SOJIF Consulting",
+    label: fr ? "Site bilingue" : "Bilingual website",
+    role: fr ? "Développeur web" : "Web developer",
+    text: fr ? "J’ai créé le site du cabinet à Dakar. Les visiteurs peuvent consulter les services juridiques, fiscaux et RH et demander un diagnostic." : "I built the Dakar firm’s website. Visitors can explore legal, tax and HR services and request a consultation.",
+    stack: "Next.js · TypeScript",
+    live: fr ? "https://www.sojifconsulting.com/fr" : "https://www.sojifconsulting.com/en",
+  },
+  {
     name: fr ? "Laboratoire de support clinique" : "Clinical Support Automation Lab",
     label: fr ? "Démo interactive" : "Interactive product demo",
     role: fr ? "Automatisation du support" : "Support automation",

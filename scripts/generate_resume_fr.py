@@ -115,7 +115,7 @@ finish()
 first_page = False
 page(2)
 text("Expérience professionnelle", 20, 7, forest, True)
-role("OMA Digital — Développeur full stack et automatisation",
+role("OMA Digital — Développeur full stack et concepteur d’automatisations",
      "Travail indépendant à temps partiel et missions par projet | Depuis 2015", [
     "Développement d’interfaces React et Next.js, d’API REST et de modèles de données relationnels.",
     "Analyse des besoins avec les clients, simplification des processus et conception de fonctionnalités maintenables.",
@@ -133,6 +133,8 @@ role("Tim Hortons — Équipier au service à la clientèle", "Emploi complémen
     "Service à la clientèle, travail en équipe et respect des procédures au quotidien.",
 ])
 section("Expérience technique complémentaire")
+text(link("https://www.sojifconsulting.com/fr", "SOJIF Consulting") + " — Création du site bilingue du cabinet à Dakar, avec présentation des services juridiques, fiscaux et RH et formulaire de contact.")
+text(link("https://omadigital23.github.io/PapaAmadouFall/", "Assistance informatique (help desk)") + " — Support bilingue, suivi des tickets, Windows, Microsoft 365 (Outlook, Teams, OneDrive, SharePoint), notions d’Active Directory et de Microsoft Entra ID.")
 text("<b>Python et Django</b> — Apprentissage à l’Université de Thiès, puis pratique dans le cadre de travaux et de projets personnels. Modèles, vues, formulaires, authentification, migrations, points de terminaison REST et règles métier liées aux données.")
 text("<b>AWS, Google Cloud et n8n</b> — Mise en service de machines virtuelles, configuration de Linux, des variables d’environnement, du DNS, de Nginx et de HTTPS. Exploitation de flux par API et webhooks, diagnostic de problèmes applicatifs, réseau et de déploiement.")
 section("Méthode de travail")

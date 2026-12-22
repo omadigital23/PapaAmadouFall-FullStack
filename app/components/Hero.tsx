@@ -41,7 +41,7 @@ export default function Hero({ fr }: { fr: boolean }) {
         <p className="role-card-label">{fr ? "En bref" : "At a glance"}</p>
         <ul>
           <li><span>2</span><b>{fr ? "Projets bilingues avec code public" : "Bilingual products with public code"}</b></li>
-          <li><span>{fr ? "+ de 5 ans" : "5+ years"}</span><b>{fr ? "Support technique chez XCM" : "Technical support at Videotron via XCM"}</b></li>
+          <li><span>{fr ? "+ de 5 ans" : "5+ years"}</span><b>{fr ? "Help desk chez XCM" : "Help desk at XCM for Videotron"}</b></li>
           <li><span>FR / EN</span><b>{fr ? "Support en français et en anglais" : "Customer support in both languages"}</b></li>
         </ul>
         <a href={githubUrl}>{fr ? "Mon profil GitHub" : "Explore my GitHub"} <Arrow /></a>
