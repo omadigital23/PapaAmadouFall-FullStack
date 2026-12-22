@@ -21,23 +21,45 @@ export default function FeaturedProjects({ fr }: { fr: boolean }) {
       stack: ["Next.js", "TypeScript", "Supabase"],
       live: fr ? "https://www.omadigital.net/fr" : omadigitalUrl,
     },
+    {
+      title: "SOJIF Consulting", id: "sojif",
+      image: fr ? "sojif-fr.jpg" : "sojif-en.jpg", width: 1280, height: 800,
+      alt: fr ? "Accueil du cabinet SOJIF à Dakar et demande de diagnostic" : "SOJIF consulting services and assessment request in Dakar",
+      type: fr ? "Site bilingue du cabinet" : "Bilingual consulting website",
+      summary: fr ? "J’ai créé le site du cabinet SOJIF à Dakar. Il présente les services de comptabilité, de fiscalité, de droit des affaires, de RH et de digitalisation et permet de demander un diagnostic." : "I built the website for SOJIF in Dakar. Visitors can explore its accounting, tax, business law, HR and digital services and request an assessment.",
+      stack: ["Next.js", "TypeScript", "FR / EN"],
+      live: fr ? "https://www.sojifconsulting.com/fr" : "https://www.sojifconsulting.com/en",
+    },
+    {
+      title: "SOJIF Compta", id: "sojif-compta",
+      image: "sojif-compta.jpg", width: 1280, height: 800,
+      alt: fr ? "Écran de connexion à l’espace comptable de SOJIF Consulting" : "Sign-in page for the SOJIF Consulting accounting workspace",
+      type: fr ? "Application comptable interne" : "Internal accounting application",
+      summary: fr ? "Pour ce même cabinet, j’ai développé une application de gestion des factures, des règlements en francs CFA et du suivi fiscal. L’accès est réservé à l’équipe de SOJIF Consulting." : "I also built SOJIF Consulting’s internal application for invoicing, tracking payments in CFA francs and following up on tax obligations. Access requires a staff account.",
+      stack: ["SYSCOHADA", "FCFA"],
+      live: "https://oma-compta.vercel.app/login",
+      restricted: true,
+    },
   ];
   return <div className="featured-projects">
     {projects.map(project => (
       <article className="feature-project" key={project.id}>
-        <div className="project-media">
+        <a className="project-media" href={project.live ?? "#checkout"}
+          aria-label={project.title + " · " + (project.restricted
+            ? (fr ? "Connexion" : "Sign in")
+            : project.live ? (fr ? "Visiter le site" : "Visit website") : (fr ? "Étude de cas" : "Case study"))}>
           <Image src={`${basePath}/projects/${project.image}`} alt={project.alt}
             width={project.width} height={project.height} unoptimized />
-        </div>
+        </a>
         <div className="feature-body">
           <p className="kicker">{project.type}</p>
           <h3>{project.title}</h3>
           <p className="project-summary">{project.summary}</p>
           <ul className="tags">{project.stack.map(tool => <li key={tool}>{tool}</li>)}</ul>
           <div className="project-links">
-            <a href={`#${project.id}`}>{fr ? "Simuler une requête" : "Simulate a request"} ↓</a>
-            <a href={`${githubUrl}/${project.repo}`}>GitHub <Arrow /></a>
-            {project.live && <a href={project.live}>{fr ? "Site" : "Website"} <Arrow /></a>}
+            {project.repo && <a href={`#${project.id}`}>{fr ? "Simuler une requête" : "Simulate a request"} ↓</a>}
+            {project.repo && <a href={`${githubUrl}/${project.repo}`}>GitHub <Arrow /></a>}
+            {project.live && <a href={project.live}>{project.restricted ? (fr ? "Page de connexion" : "Sign-in page") : (fr ? "Visiter le site" : "Visit website")} <Arrow /></a>}
           </div>
         </div>
       </article>

@@ -1234,7 +1234,7 @@ img {
 .feature-project { border-radius: 14px; display: flex; flex-direction: column; }
 .feature-body { flex: 1; display: flex; flex-direction: column; }
 .feature-body .project-links { margin-top: auto; flex-wrap: wrap; }
-.project-media { background: var(--soft); border-top: 22px solid var(--soft); position: relative; box-sizing: content-box; overflow: visible; }
+.project-media { display: block; background: var(--soft); border-top: 22px solid var(--soft); position: relative; box-sizing: content-box; overflow: visible; }
 .project-media::before {
   content: ""; position: absolute; top: -14px; left: 15px; width: 6px; height: 6px;
   border-radius: 50%; background: var(--muted); box-shadow: 11px 0 var(--muted), 22px 0 var(--muted);
@@ -1294,5 +1294,5 @@ img {
 }
 
 @media (min-width: 1041px) {
-  .supporting-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .supporting-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }

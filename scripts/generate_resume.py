@@ -101,9 +101,9 @@ def build(path: Path):
         leftMargin=0.58 * inch,
         topMargin=0.48 * inch,
         bottomMargin=0.52 * inch,
-        title="Papa Amadou Fall - Full Stack Engineer II Resume",
+        title="Papa Amadou Fall - Full Stack Engineer Resume",
         author="Papa Amadou Fall",
-        subject="Full Stack Engineer II - React, TypeScript, Python, Django, MySQL and AWS",
+        subject="Full Stack Engineer - React, TypeScript, Python, Django, MySQL and AWS",
     )
 
     story = [
@@ -181,6 +181,8 @@ def build(path: Path):
                 ],
                 styles,
             ),
+            Spacer(1, 7),
+            Paragraph("<b>SOJIF Consulting, Dakar | Two applications</b> - I built the firm's <link href='https://www.sojifconsulting.com/en' color='#4f6f00'><u>bilingual website</u></link> for its accounting, tax, business law, HR and digital services. I also developed <link href='https://oma-compta.vercel.app/login' color='#4f6f00'><u>SOJIF Compta</u></link>, its internal application for invoicing, payment tracking and tax follow-up.", styles["body"]),
             PageBreak(),
             section_heading("Professional experience", styles),
             Spacer(1, 6),
@@ -200,7 +202,7 @@ def build(path: Path):
                 "December 2020 - June 2026",
                 [
                     "Investigated and resolved production-facing connectivity, service and configuration issues through structured remote diagnosis.",
-                    "Documented and escalated complex defects while communicating clearly in French and English; developed accountable root-cause habits in a high-volume environment.",
+                    "Documented incidents, investigated root causes and escalated complex issues in French and English.",
                 ],
                 styles,
             ),
@@ -209,52 +211,25 @@ def build(path: Path):
                 "Nettransact - Web Developer",
                 "Full time | Senegal | 2014 - 2016",
                 [
-                    "Worked as a developer on the scalability of the company website in a commercial e-commerce environment.",
+                    "Worked on scaling the company’s e-commerce website.",
                 ],
                 styles,
             ),
             Spacer(1, 4),
             Paragraph("<b>Additional Canadian employment:</b> Tim Hortons - Customer Service Team Member | June 2026 - Present. Reliability, teamwork, procedure compliance and customer communication.", styles["small"]),
-            section_heading("Additional engineering experience", styles),
+            section_heading("IT support and other skills", styles),
             Spacer(1, 6),
-            Paragraph("<b>Python/Django:</b> Learned Python and Django at the University of Thies and continue through practical assignments, personal projects and hands-on practice with models, views, forms, authentication, migrations, REST endpoints and database-backed rules.", styles["body"]),
+            Paragraph("<b>Help desk</b> - Bilingual remote troubleshooting, ticket documentation and escalation. Tools include Zendesk, Windows and Microsoft 365 (Outlook, Teams, OneDrive, SharePoint). Foundational knowledge of Active Directory and Microsoft Entra ID.", styles["body"]),
+            Paragraph("<b>Python/Django:</b> University of Thies coursework and personal projects covering models, views, forms, authentication, migrations, REST endpoints and database-backed rules.", styles["body"]),
             Paragraph("<b>AWS, Google Cloud and n8n:</b> Provision cloud VMs; configure Linux, environment variables, DNS, Nginx and HTTPS; operate API/webhook workflows and troubleshoot application, network and deployment issues.", styles["body"]),
             section_heading("Engineering approach", styles),
             Spacer(1, 5),
         ]
     )
 
-    approach = Table(
-        [
-            [
-                Paragraph("<b>Ownership</b><br/>Requirement through release and maintenance.", styles["skill_text"]),
-                Paragraph("<b>Quality</b><br/>Clear, typed, testable code and documented decisions.", styles["skill_text"]),
-                Paragraph("<b>Reliability</b><br/>Root-cause diagnosis and trusted data boundaries.", styles["skill_text"]),
-            ],
-            [
-                Paragraph("<b>Customer focus</b><br/>Understandable flows and useful recovery states.", styles["skill_text"]),
-                Paragraph("<b>Simplicity</b><br/>Maintainable systems without unnecessary complexity.", styles["skill_text"]),
-                Paragraph("<b>Growth</b><br/>Production work, feedback and deliberate practice.", styles["skill_text"]),
-            ],
-        ],
-        colWidths=[2.28 * inch, 2.28 * inch, 2.28 * inch],
-    )
-    approach.setStyle(
-        TableStyle(
-            [
-                ("BOX", (0, 0), (-1, -1), 0.5, LINE),
-                ("INNERGRID", (0, 0), (-1, -1), 0.35, LINE),
-                ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                ("LEFTPADDING", (0, 0), (-1, -1), 6),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 6),
-                ("TOPPADDING", (0, 0), (-1, -1), 5),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
-            ]
-        )
-    )
     story.extend(
         [
-            approach,
+            Paragraph("I follow features from requirements through maintenance, document decisions, write typed, testable code and investigate root causes. I use customer feedback to simplify workflows and improve error recovery.", styles["body"]),
             section_heading("Education, languages and work authorization", styles),
             Spacer(1, 6),
             Paragraph("<b>Bachelor's Degree in Management Information Systems</b> - University of Thies, Senegal", styles["body"]),
@@ -268,8 +243,7 @@ def build(path: Path):
     doc.build(story, onFirstPage=draw_page, onLaterPages=draw_page)
 
 
-for output in OUTPUTS:
-    build(output)
-
-print(PUBLIC_RESUME)
-print(TARGETED_RESUME)
+if __name__ == "__main__":
+    for output in OUTPUTS:
+        build(output)
+        print(output)

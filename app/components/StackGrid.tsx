@@ -29,8 +29,8 @@ export default function StackGrid({ fr }: { fr: boolean }) {
       <article className="stack-card help-desk">
         <h3>{fr ? "Assistance informatique (help desk)" : "IT support and help desk"}</h3>
         <p>{fr
-          ? "Support bilingue, diagnostic à distance, suivi des tickets et transfert des incidents. Windows, Microsoft 365 (Outlook, Teams, OneDrive, SharePoint), bases d’Active Directory et de Microsoft Entra ID."
-          : "Bilingual support, remote troubleshooting, ticket tracking and escalation. Windows, Microsoft 365 (Outlook, Teams, OneDrive, SharePoint), Active Directory and Microsoft Entra ID fundamentals."}</p>
+          ? "Support bilingue, diagnostic à distance, suivi des tickets et transfert des incidents. Zendesk, Windows, Microsoft 365 (Outlook, Teams, OneDrive, SharePoint), bases d’Active Directory et de Microsoft Entra ID."
+          : "Bilingual support, remote troubleshooting, ticket tracking and escalation. Zendesk, Windows, Microsoft 365 (Outlook, Teams, OneDrive, SharePoint), Active Directory and Microsoft Entra ID fundamentals."}</p>
         <a className="text-link" href="https://omadigital23.github.io/PapaAmadouFall/">
           {fr ? "Portfolio de support (EN)" : "Help desk portfolio"} ↗
         </a>

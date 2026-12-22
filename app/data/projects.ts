@@ -29,28 +29,12 @@ export const roleFit = [
 
 export const supportingProjects = (fr: boolean) => [
   {
-    name: "SOJIF Consulting",
-    label: fr ? "Site bilingue" : "Bilingual website",
-    role: fr ? "Développeur web" : "Web developer",
-    text: fr ? "J’ai créé le site du cabinet à Dakar. Les visiteurs peuvent consulter les services juridiques, fiscaux et RH et demander un diagnostic." : "I built the Dakar firm’s website. Visitors can explore legal, tax and HR services and request a consultation.",
-    stack: "Next.js · TypeScript",
-    live: fr ? "https://www.sojifconsulting.com/fr" : "https://www.sojifconsulting.com/en",
-  },
-  {
     name: fr ? "Laboratoire de support clinique" : "Clinical Support Automation Lab",
     label: fr ? "Démo interactive" : "Interactive product demo",
     role: fr ? "Automatisation du support" : "Support automation",
     text: fr ? "Des règles locales classent des demandes fictives et proposent une réponse à réviser." : "Local rules classify fictional tickets and suggest a response for human review.",
     stack: "React · TypeScript",
     live: `${basePath}/${fr ? "fr/" : ""}support-automation-demo/`,
-  },
-  {
-    name: "SOJIF Compta",
-    label: fr ? "Application privée" : "Private client product",
-    role: fr ? "Développeur full stack" : "Full Stack Developer",
-    text: fr ? "Espace de gestion comptable avec authentification, facturation et suivi des règlements." : "Authenticated SaaS workflows for structured accounting operations.",
-    stack: "SYSCOHADA · CFA",
-    live: "https://oma-compta.vercel.app/login",
   },
   {
     name: "Cloud Network Academy",
