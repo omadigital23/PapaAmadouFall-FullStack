@@ -8,14 +8,13 @@ export default function FeaturedProjects() {
       <article className="feature-project">
         <div className="project-media nubia-media">
           <Image
-            src={`${basePath}/projects/nubia-aura.webp`}
-            alt="NUBIA AURA wax-shirt product photography used in the live commerce experience"
-            width={800}
-            height={1200}
+            src={`${basePath}/projects/nubia-home.webp`}
+            alt="NUBIA AURA storefront with catalog and custom order options"
+            width={1200}
+            height={750}
             sizes="(max-width: 760px) 100vw, 50vw"
             unoptimized
           />
-          <span>E-commerce case study</span>
         </div>
         <div className="feature-body">
           <p className="kicker">Principal case study · Full Stack Engineer</p>
@@ -46,14 +45,13 @@ export default function FeaturedProjects() {
       <article className="feature-project">
         <div className="project-media oma-media">
           <Image
-            src={`${basePath}/projects/oma-digital.webp`}
-            alt="OMA Digital bilingual platform identity from the production application"
-            width={1200}
-            height={630}
+            src={`${basePath}/projects/oma-home.jpg`}
+            alt="OMA Digital homepage showing services and a free audit booking option"
+            width={1280}
+            height={800}
             sizes="(max-width: 760px) 100vw, 50vw"
             unoptimized
           />
-          <span>Public repository + live platform</span>
         </div>
         <div className="feature-body">
           <p className="kicker">Production platform · Full Stack Developer</p>

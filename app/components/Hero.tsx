@@ -1,12 +1,19 @@
-import { resumePath, email, githubUrl } from "../data/config";
+import Image from "next/image";
+import { basePath, resumePath, email, githubUrl } from "../data/config";
 import Arrow from "./Arrow";
 
 export default function Hero() {
   return (
     <section id="top" className="hero shell" aria-labelledby="hero-title">
       <div className="hero-copy">
-        <p className="hero-name">Papa Amadou Fall</p>
-        <p className="eyebrow">Full Stack Engineer · Campbell River, BC</p>
+        <div className="identity">
+          <Image className="portrait" src={`${basePath}/assets/papa-amadou-fall.jpg`}
+            width={88} height={88} alt="" unoptimized loading="eager" />
+          <div>
+            <p className="hero-name">Papa Amadou Fall</p>
+            <p className="eyebrow">Full Stack Engineer · <span className="whitespace-nowrap">Campbell River, BC</span></p>
+          </div>
+        </div>
         <h1 id="hero-title">
           I build full-stack applications that solve real business problems.
         </h1>
