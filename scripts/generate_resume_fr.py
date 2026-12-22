@@ -131,6 +131,7 @@ role("XCM Sourcing — Projet Vidéotron — Agent de support technique bilingue
     "Diagnostic à distance et résolution de problèmes de connectivité, de service et de configuration en production.",
     "Recherche des causes, documentation des anomalies complexes et transmission aux équipes spécialisées. Suivi en français et en anglais.",
 ])
+role("Elimpech LTD — Gestionnaire de stock", "2016 – 2020", [])
 role("Nettransact — Développeur web", "Temps plein | Sénégal | 2014 – 2016", [
     "Contribution à l’adaptation du site de commerce en ligne de l’entreprise à la montée en charge.",
 ])
@@ -140,10 +141,10 @@ role("Tim Hortons — Équipier au service à la clientèle", "Emploi complémen
 section("Assistance informatique et autres compétences")
 text(link("https://omadigital23.github.io/PapaAmadouFall/", "Assistance informatique (help desk)") +
      " — Diagnostic à distance en français et en anglais, documentation des tickets et transmission aux équipes spécialisées. Utilisation de Zendesk, de Windows et de Microsoft 365 (Outlook, Teams, OneDrive et SharePoint). Notions d’Active Directory et de Microsoft Entra ID.")
-text("<b>Python et Django</b> — Apprentissage à l’Université de Thiès, puis pratique dans le cadre de travaux et de projets personnels. Modèles, vues, formulaires, authentification, migrations, points de terminaison REST et règles métier liées aux données.")
+text("<b>Python et Django</b> — Cours à l’Université de Thiès et projets personnels sur les modèles, vues, formulaires, mécanismes d’authentification, migrations, API REST et règles métier liées aux données.")
 text("<b>AWS, Google Cloud et n8n</b> — Mise en service de machines virtuelles, configuration de Linux, des variables d’environnement, du DNS, de Nginx et de HTTPS. Exploitation de flux par API et webhooks, diagnostic de problèmes applicatifs, réseau et de déploiement.")
 section("Méthode de travail")
-text("J’accompagne les projets de l’analyse des besoins à la maintenance. Je documente les décisions, rédige du code typé et testable et recherche les causes des incidents. Les retours des utilisateurs m’aident à simplifier les parcours et à améliorer la gestion des erreurs.")
+text("De l’analyse des besoins à la maintenance, je documente les décisions, écris du code typé et testable et analyse les incidents. Les retours des utilisateurs guident la simplification des parcours et la gestion des erreurs.")
 section("Formation")
 text("<b>Licence en informatique de gestion</b> — Université de Thiès, Sénégal")
 text("Systèmes d’information, Python, bases de données, génie logiciel, développement web, gestion d’entreprise et informatique des organisations.")

@@ -207,6 +207,8 @@ def build(path: Path):
                 styles,
             ),
             Spacer(1, 6),
+            role_block("Elimpech LTD - Inventory Controller", "2016 - 2020", [], styles),
+            Spacer(1, 6),
             role_block(
                 "Nettransact - Web Developer",
                 "Full time | Senegal | 2014 - 2016",

@@ -9,6 +9,7 @@ export default function Experience({ fr }: { fr: boolean }) {
     ["XCM Sourcing — Vidéotron", fr ? "Déc. 2020 — Juin 2026" : "Dec 2020 — Jun 2026",
       fr ? "Agent de support technique bilingue" : "Bilingual technical support representative",
       fr ? "Diagnostic, documentation des incidents, transfert aux équipes spécialisées et suivi en français et en anglais." : "Troubleshooting, incident documentation, escalation and follow-up in French and English."],
+    ["Elimpech LTD", "2016 — 2020", fr ? "Gestionnaire de stock" : "Inventory Controller"],
     ["Nettransact", "2014 — 2016",
       fr ? "Développeur web à temps plein au Sénégal" : "Full-time web developer in Senegal",
       fr ? "Développement du site de commerce en ligne de l’entreprise." : "Development work on the company’s e-commerce website."],
@@ -20,7 +21,7 @@ export default function Experience({ fr }: { fr: boolean }) {
           <article key={company}>
             <p className="date">{date}</p>
             <div><h3>{company}</h3><p className="role">{role}</p></div>
-            <p>{text}</p>
+            {text && <p>{text}</p>}
           </article>
         ))}
       </div>
