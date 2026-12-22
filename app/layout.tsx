@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const title = "Papa Amadou Fall | Full Stack Engineer II";
+const title = "Papa Amadou Fall | Full Stack Developer";
 const description = "Full Stack Engineer in British Columbia delivering reliable SaaS features across React, TypeScript, Python/Django, REST APIs, relational data and cloud deployment.";
 
 export const metadata: Metadata = {
@@ -21,6 +21,7 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, them
 
 const themeScript = `
   (function() {
+    document.documentElement.lang = location.pathname.includes('/fr/') ? 'fr-CA' : 'en-CA';
     try {
       var saved = localStorage.getItem('theme');
       var pref = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';

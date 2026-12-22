@@ -1,73 +1,44 @@
-export default function Experience() {
+export default function Experience({ fr }: { fr: boolean }) {
+  const jobs = [
+    ["OMA Digital", fr ? "Depuis 2015" : "2015 — Present",
+      fr ? "Développement full stack indépendant à temps partiel" : "Part-time freelance full-stack development",
+      fr ? "Interfaces React et Next.js, API, bases de données, automatisation avec n8n et déploiement cloud." : "React and Next.js interfaces, APIs, databases, n8n automation and cloud deployments."],
+    ["Tim Hortons", fr ? "Depuis juin 2026" : "Jun 2026 — Present",
+      fr ? "Service à la clientèle" : "Customer service team member",
+      fr ? "Accueil et service à la clientèle au Canada." : "Customer service in Canada."],
+    ["XCM Sourcing — Vidéotron", fr ? "Déc. 2020 — Juin 2026" : "Dec 2020 — Jun 2026",
+      fr ? "Agent de support technique bilingue" : "Bilingual technical support representative",
+      fr ? "Diagnostic, documentation des incidents, transfert aux équipes spécialisées et suivi en français et en anglais." : "Troubleshooting, incident documentation, escalation and follow-up in French and English."],
+    ["Nettransact", "2014 — 2016",
+      fr ? "Développeur web à temps plein au Sénégal" : "Full-time web developer in Senegal",
+      fr ? "Développement du site de commerce en ligne de l’entreprise." : "Development work on the company’s e-commerce website."],
+  ];
   return (
     <div className="experience-layout">
       <div className="timeline">
-        <article>
-          <p className="date">2015 — Present</p>
-          <div>
-            <h3>OMA Digital</h3>
-            <p className="role">Full Stack Developer / Automation Builder · Part-time freelance</p>
-          </div>
-          <p>
-            Product architecture, React/Next.js interfaces, APIs, schemas,
-            authentication, integrations, cloud deployment, n8n,
-            testing, debugging and documentation.
-          </p>
-        </article>
-        <article>
-          <p className="date">Dec 2020 — Jun 2026</p>
-          <div>
-            <h3>XCM Sourcing — Videotron</h3>
-            <p className="role">Bilingual Technical Support Representative</p>
-          </div>
-          <p>
-            Structured diagnosis, production troubleshooting, escalation,
-            technical documentation and customer communication in a high-volume environment.
-          </p>
-        </article>
-        <article>
-          <p className="date">2014 — 2016</p>
-          <div>
-            <h3>Nettransact</h3>
-            <p className="role">Web Developer · Full time · Senegal</p>
-          </div>
-          <p>
-            Web development focused on the scalability of the company website
-            in a commercial e-commerce environment.
-          </p>
-        </article>
-        <article>
-          <p className="date">Jun 2026 — Present</p>
-          <div>
-            <h3>Tim Hortons</h3>
-            <p className="role">Customer Service Team Member</p>
-          </div>
-          <p>
-            Canadian workplace experience demonstrating reliability, teamwork,
-            procedure compliance and customer communication.
-          </p>
-        </article>
+        {jobs.map(([company, date, role, text]) => (
+          <article key={company}>
+            <p className="date">{date}</p>
+            <div><h3>{company}</h3><p className="role">{role}</p></div>
+            <p>{text}</p>
+          </article>
+        ))}
       </div>
-
       <aside className="background-card">
         <div>
-          <p className="kicker">Education</p>
-          <h3>Bachelor&apos;s Degree in Management Information Systems</h3>
-          <p>University of Thies, Senegal</p>
+          <p className="kicker">{fr ? "Formation" : "Education"}</p>
+          <h3>{fr ? "Licence en informatique de gestion" : "Bachelor’s degree in Management Information Systems"}</h3>
+          <p>{fr ? "Université de Thiès, Sénégal" : "University of Thiès, Senegal"}</p>
         </div>
         <div>
-          <p className="kicker">Languages</p>
-          <p><b>French:</b> TCF Canada C1 / B2 speaking</p>
-          <p><b>English:</b> Professional working proficiency</p>
-          <p><b>Wolof:</b> Native</p>
+          <p className="kicker">{fr ? "Langues" : "Languages"}</p>
+          <p>{fr ? "Français · TCF Canada, C1 en compréhension orale et écrite et en expression écrite, B2 en expression orale." : "French · TCF Canada, C1 in listening, reading and writing, B2 in speaking."}</p>
+          <p>{fr ? "Anglais · Usage professionnel" : "English · Professional proficiency"}</p>
+          <p>Wolof · {fr ? "Langue maternelle" : "Native"}</p>
         </div>
         <div>
           <p className="kicker">Canada</p>
-          <p>
-            Based in Campbell River, BC. Valid employer-specific, LMIA-exempt
-            work permit under the Francophone Mobility Program; employer change
-            requires the applicable process and a new permit approval.
-          </p>
+          <p>{fr ? "Campbell River, Colombie-Britannique. Permis de travail lié à un employeur dans le cadre de Mobilité francophone." : "Campbell River, BC. Employer-specific work permit under the Francophone Mobility Program."}</p>
         </div>
       </aside>
     </div>

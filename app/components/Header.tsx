@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
-import { resumePath, githubUrl } from "../data/config";
+import { basePath, resumePath, githubUrl } from "../data/config";
 import Arrow from "./Arrow";
 
 function SunIcon() {
@@ -28,7 +28,7 @@ function MoonIcon() {
   );
 }
 
-export default function Header() {
+export default function Header({ fr }: { fr: boolean }) {
   const [theme, setTheme] = useState<"light" | "dark">("light");
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -66,28 +66,34 @@ export default function Header() {
 
   return (
     <header className="site-header">
-      <nav className="nav shell" aria-label="Main navigation">
-        <a className="brand" href="#top" aria-label="Papa Amadou Fall, home">
+      <nav className="nav shell" aria-label={fr ? "Navigation principale" : "Main navigation"}>
+        <a className="brand" href="#top" aria-label={fr ? "Papa Amadou Fall, accueil" : "Papa Amadou Fall, home"}>
           PAF<span>.</span>
         </a>
 
         {/* Desktop nav */}
         <div className={`nav-links ${menuOpen ? "nav-open" : ""}`}>
-          <a href="#projects" onClick={closeMenu}>Projects</a>
-          <a href="#system-case" onClick={closeMenu}>Case study</a>
-          <a href="#experience" onClick={closeMenu}>Experience</a>
+          <a href="#projects" onClick={closeMenu}>{fr ? "Projets" : "Projects"}</a>
+          <a href="#system-case" onClick={closeMenu}>{fr ? "Études de cas" : "Case studies"}</a>
+          <a href="#experience" onClick={closeMenu}>{fr ? "Parcours" : "Experience"}</a>
           <a href={githubUrl} onClick={closeMenu}>GitHub <Arrow /></a>
           <a className="nav-resume" href={resumePath} download onClick={closeMenu}>
-            Resume <Arrow />
+            {fr ? "CV (EN)" : "Resume"} <Arrow />
           </a>
         </div>
 
         <div className="nav-actions">
+          <a className="language" href={`${basePath}/${fr ? "" : "fr/"}`}
+            hrefLang={fr ? "en" : "fr"} lang={fr ? "en" : "fr"}
+            aria-label={fr ? "English" : "Français"}
+            onClick={event => { event.currentTarget.hash = window.location.hash; }}>
+            {fr ? "EN" : "FR"}
+          </a>
           <button
             className="theme-toggle"
             type="button"
             onClick={toggleTheme}
-            aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
+            aria-label={fr ? (theme === "light" ? "Thème sombre" : "Thème clair") : `Switch to ${theme === "light" ? "dark" : "light"} mode`}
           >
             {theme === "light" ? <MoonIcon /> : <SunIcon />}
           </button>
@@ -96,7 +102,7 @@ export default function Header() {
             className={`menu-toggle ${menuOpen ? "menu-open" : ""}`}
             type="button"
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-label={fr ? (menuOpen ? "Fermer le menu" : "Ouvrir le menu") : menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
           >
             <span />

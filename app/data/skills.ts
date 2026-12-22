@@ -1,9 +1,9 @@
 export const skillGroups = [
-  ["Frontend", "React, TypeScript, Next.js, JavaScript, responsive UI, forms, component architecture, accessibility and internationalization"],
-  ["Backend", "Python, Django, REST APIs, Next.js API routes, Node.js, authentication, authorization, validation and integrations"],
-  ["Data", "MySQL, PostgreSQL, Supabase, SQL, schema design, migrations, Row Level Security and data integrity"],
-  ["Cloud & delivery", "AWS, Google Cloud, Linux, Nginx, DNS, HTTPS, Vercel, GitHub Pages, GitHub Actions and CI/CD fundamentals"],
-  ["Quality & automation", "Strict TypeScript, ESLint, Vitest, Jest, Playwright, debugging, n8n, webhooks and AI integrations"],
+  ["Frontend", "React, TypeScript, Next.js, JavaScript, HTML, CSS"],
+  ["Backend", "Python, Django, REST, Node.js, Next.js"],
+  ["Data", "MySQL, PostgreSQL, Supabase, SQL, RLS"],
+  ["Cloud & delivery", "AWS, Google Cloud, Linux, Nginx, Vercel, GitHub Actions"],
+  ["Quality & automation", "ESLint, Vitest, Jest, Playwright, n8n"],
 ] as const;
 
 export const principles = [

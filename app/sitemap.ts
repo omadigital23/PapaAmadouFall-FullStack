@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
+import { siteUrl } from "./data/config";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: "https://omadigital23.github.io/PapaAmadouFall-FullStack/", lastModified: new Date(), changeFrequency: "monthly", priority: 1 }];
+  return ["", "fr/", "support-automation-demo/", "fr/support-automation-demo/"].map(path => ({ url: siteUrl + path }));
 }

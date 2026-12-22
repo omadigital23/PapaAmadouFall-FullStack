@@ -1,85 +1,46 @@
 import Image from "next/image";
-import { basePath, githubUrl } from "../data/config";
+import { basePath, githubUrl, omadigitalUrl } from "../data/config";
 import Arrow from "./Arrow";
 
-export default function FeaturedProjects() {
-  return (
-    <div className="featured-projects">
-      <article className="feature-project">
-        <div className="project-media nubia-media">
-          <Image
-            src={`${basePath}/projects/nubia-home.webp`}
-            alt="NUBIA AURA storefront with catalog and custom order options"
-            width={1200}
-            height={750}
-            sizes="(max-width: 760px) 100vw, 50vw"
-            unoptimized
-          />
+export default function FeaturedProjects({ fr }: { fr: boolean }) {
+  const projects = [
+    {
+      title: "NUBIA AURA", repo: "NUBIAAURA", id: "checkout",
+      image: "nubia-home.webp", width: 1200, height: 750,
+      alt: fr ? "Catalogue et commande sur mesure de NUBIA AURA" : "NUBIA AURA catalog and custom orders",
+      type: fr ? "Commerce en ligne" : "E-commerce",
+      summary: fr ? "La boutique propose un catalogue et des commandes sur mesure. L’API vérifie le panier et le stock avant de créer une commande." : "The storefront offers catalog and custom orders. The API checks cart data and availability before creating an order.",
+      stack: ["React", "TypeScript", "Next.js"],
+    },
+    {
+      title: "OMA Digital", repo: "OMADIGITAL", id: "inquiry",
+      image: "oma-home.jpg", width: 1280, height: 800,
+      alt: fr ? "Accueil et services d’OMA Digital" : "OMA Digital homepage and services",
+      type: fr ? "Site de services" : "Service website",
+      summary: fr ? "Le formulaire de contact vérifie les coordonnées et enregistre les demandes dans Supabase avant de déclencher les notifications." : "The contact form checks the visitor’s details and stores inquiries in Supabase before triggering notifications.",
+      stack: ["Next.js", "TypeScript", "Supabase"],
+      live: fr ? "https://www.omadigital.net/fr" : omadigitalUrl,
+    },
+  ];
+  return <div className="featured-projects">
+    {projects.map(project => (
+      <article className="feature-project" key={project.id}>
+        <div className="project-media">
+          <Image src={`${basePath}/projects/${project.image}`} alt={project.alt}
+            width={project.width} height={project.height} unoptimized />
         </div>
         <div className="feature-body">
-          <p className="kicker">Principal case study · Full Stack Engineer</p>
-          <h3>NUBIA AURA</h3>
-          <p className="project-summary">
-            I built a checkout in English and French that connects stock reservations, payments and order history.
-          </p>
-          <ul className="project-points">
-            <li>Show shoppers when an item is unavailable</li>
-            <li>Recheck prices and stock on the server</li>
-            <li>Send order updates after payment</li>
-          </ul>
-          <ol className="system-flow" aria-label="NUBIA AURA system flow">
-            <li>React UI</li>
-            <li>API rules</li>
-            <li>Stock + data</li>
-            <li>Order events</li>
-          </ol>
+          <p className="kicker">{project.type}</p>
+          <h3>{project.title}</h3>
+          <p className="project-summary">{project.summary}</p>
+          <ul className="tags">{project.stack.map(tool => <li key={tool}>{tool}</li>)}</ul>
           <div className="project-links">
-            <a href="#system-case">Checkout case study ↓</a>
-            <a href={`${githubUrl}/NUBIAAURA`}>
-              Repository <Arrow />
-            </a>
+            <a href={`#${project.id}`}>{fr ? "Simuler une requête" : "Simulate a request"} ↓</a>
+            <a href={`${githubUrl}/${project.repo}`}>GitHub <Arrow /></a>
+            {project.live && <a href={project.live}>{fr ? "Site" : "Website"} <Arrow /></a>}
           </div>
         </div>
       </article>
-
-      <article className="feature-project">
-        <div className="project-media oma-media">
-          <Image
-            src={`${basePath}/projects/oma-home.jpg`}
-            alt="OMA Digital homepage showing services and a free audit booking option"
-            width={1280}
-            height={800}
-            sizes="(max-width: 760px) 100vw, 50vw"
-            unoptimized
-          />
-        </div>
-        <div className="feature-body">
-          <p className="kicker">Production platform · Full Stack Developer</p>
-          <h3>OMA Digital</h3>
-          <p className="project-summary">
-            I built a bilingual site where visitors can use an AI assistant to find a service and send an inquiry.
-          </p>
-          <ul className="project-points">
-            <li>Built reusable Next.js pages and API routes</li>
-            <li>Added input validation and rate limits to protect the API</li>
-            <li>Tested with Vitest and Playwright and added offline access</li>
-          </ul>
-          <ol className="system-flow" aria-label="OMA Digital system flow">
-            <li>Next.js UI</li>
-            <li>API routes</li>
-            <li>Supabase + AI</li>
-            <li>Tests + deploy</li>
-          </ol>
-          <div className="project-links">
-            <a href="https://www.omadigital.net/en">
-              Live platform <Arrow />
-            </a>
-            <a href="https://github.com/omadigital23/OMADIGITAL">
-              Repository <Arrow />
-            </a>
-          </div>
-        </div>
-      </article>
-    </div>
-  );
+    ))}
+  </div>;
 }

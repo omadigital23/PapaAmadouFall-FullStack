@@ -1,5 +1,10 @@
 import { skillGroups } from "../data/skills";
 
+const labels = {
+  Frontend: "Interfaces", Backend: "Serveur", Data: "Données",
+  "Cloud & delivery": "Cloud et déploiement", "Quality & automation": "Qualité et automatisation",
+};
+
 const icons = {
   Frontend: "M2 4h20v16H2z M2 9h20 M6 13l-2 2 2 2 M17 13l2 2-2 2 M13 12l-2 6",
   Backend: "M3 3h18v7H3z M3 14h18v7H3z M7 6.5h2 M7 17.5h2",
@@ -8,7 +13,7 @@ const icons = {
   "Quality & automation": "M4 4h16v16H4z M8 12l3 3 6-7",
 };
 
-export default function StackGrid() {
+export default function StackGrid({ fr }: { fr: boolean }) {
   return (
     <div className="stack-grid">
       {skillGroups.map(([title, text]) => (
@@ -17,17 +22,14 @@ export default function StackGrid() {
             fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round">
             <path d={icons[title]} />
           </svg>
-          <h3>{title}</h3>
+          <h3>{fr ? labels[title] : title}</h3>
           <p>{text}</p>
         </article>
       ))}
       <article className="learning-card">
-        <p className="kicker">Currently learning</p>
+        <p className="kicker">{fr ? "En apprentissage" : "Currently learning"}</p>
         <h3>Kubernetes · Terraform · CircleCI</h3>
-        <p>
-          Expanding existing cloud and CI/CD fundamentals toward container
-          orchestration, infrastructure as code and additional delivery tooling.
-        </p>
+
       </article>
     </div>
   );
