@@ -27,8 +27,8 @@ export default function Hero({ fr }: { fr: boolean }) {
           <a className="button primary" href="#projects">
             {fr ? "Voir les projets" : "View projects"} <Arrow />
           </a>
-          <a className="button secondary" href={resumePath} download>
-            {fr ? "CV en anglais" : "Download Resume"} <Arrow />
+          <a className="button secondary" href={resumePath(fr)} download>
+            {fr ? "Télécharger le CV" : "Download Resume"} <Arrow />
           </a>
           <a className="text-link" href={`mailto:${email}`}>{fr ? "Me contacter" : "Contact me"}</a>
         </div>

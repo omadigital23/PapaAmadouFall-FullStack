@@ -23,8 +23,8 @@ export default function Contact({ fr }: { fr: boolean }) {
             <a href={githubUrl}>
               GitHub <Arrow />
             </a>
-            <a href={resumePath} download>
-              {fr ? "CV en anglais" : "Resume"} <Arrow />
+            <a href={resumePath(fr)} download>
+              {fr ? "CV" : "Resume"} <Arrow />
             </a>
           </div>
         </div>

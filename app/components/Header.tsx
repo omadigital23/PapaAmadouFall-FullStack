@@ -77,8 +77,8 @@ export default function Header({ fr }: { fr: boolean }) {
           <a href="#system-case" onClick={closeMenu}>{fr ? "Études de cas" : "Case studies"}</a>
           <a href="#experience" onClick={closeMenu}>{fr ? "Parcours" : "Experience"}</a>
           <a href={githubUrl} onClick={closeMenu}>GitHub <Arrow /></a>
-          <a className="nav-resume" href={resumePath} download onClick={closeMenu}>
-            {fr ? "CV (EN)" : "Resume"} <Arrow />
+          <a className="nav-resume" href={resumePath(fr)} download onClick={closeMenu}>
+            {fr ? "CV" : "Resume"} <Arrow />
           </a>
         </div>
 
